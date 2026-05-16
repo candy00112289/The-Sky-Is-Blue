@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sky Is Blue! - English Lesson</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f9ff;
+        }
+        .ipa-text { color: #0369a1; font-family: monospace; }
+        .translation-text { color: #4b5563; font-style: italic; }
+        .card { transition: transform 0.2s; }
+        .card:hover { transform: translateY(-2px); }
+        .hidden-content { display: none; }
+        .show .hidden-content { display: block; }
+    </style>
+</head>
+<body class="pb-20">
+
+    <!-- Header -->
+    <header class="bg-blue-600 text-white py-12 px-4 text-center shadow-lg mb-8">
+        <h1 class="text-4xl font-bold mb-2">The Sky Is Blue! ☁️</h1>
+        <p class="text-blue-100 max-w-2xl mx-auto">Học tiếng Anh qua câu chuyện về bầu trời và môi trường.</p>
+        
+        <div class="mt-8 flex justify-center gap-4">
+            <button onclick="toggleVisibility('ipa')" class="bg-white text-blue-600 px-4 py-2 rounded-full font-semibold shadow hover:bg-blue-50">
+                Bật/Tắt IPA
+            </button>
+            <button onclick="toggleVisibility('translation')" class="bg-white text-blue-600 px-4 py-2 rounded-full font-semibold shadow hover:bg-blue-50">
+                Bật/Tắt Dịch Nghĩa
+            </button>
+        </div>
+		<h2 class="text-xl font-bold text-gray-800">One Story A Day!</h2>
+		<img src="The-sky-is-blue.bmp" alt="The sky is blue" class="w-full object-cover" onerror="this.src='The-sky-is-blue.png'">
+		<h2 class="text-xl font-bold text-gray-800">Mind Map</h2>
+		<img src="The-sky-is-blue-2.bmp" alt="The sky is blue 2" class="w-full object-cover" onerror="this.src='The-sky-is-blue-2.png'">
+		<h2 class="text-xl font-bold text-gray-800">Audio</h2>
+		<audio controls src="The-sky-is-blue.mp3" type="audio/m4a"/>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4">
+        
+        <!-- Story Section -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-blue-800 mb-6 flex items-center">
+                <span class="mr-2">📖</span> Bài đọc (Reading)
+            </h2>
+            <div class="space-y-4">
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">1. My uncle sends me a picture.</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/maɪ ˈʌŋ.kəl sendz mi ə ˈpɪk.tʃər/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: Chú của tôi gửi cho tôi một bức ảnh.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">2. It’s a picture of a blue sky and white clouds.</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/ɪts ə ˈpɪk.tʃər əv ə bluː skaɪ ænd waɪt klaʊdz/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: Đó là một bức ảnh về bầu trời xanh và những đám mây trắng.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">3. “I am so happy to see the blue sky!” says my uncle.</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/aɪ æm soʊ ˈhæp.i tə siː ðə bluː skaɪ/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: “Chú rất vui khi nhìn thấy bầu trời xanh!” chú tôi nói.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">4. I wonder why.</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/aɪ ˈwʌn.dər waɪ/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: Tôi tự hỏi tại sao.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">5. “Isn’t the sky always blue?”</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/ˈɪz.ənt ðə skaɪ ˈɔːl.weɪz bluː/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: “Bầu trời chẳng phải lúc nào cũng xanh sao?”</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">6. “No,” he says.</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/noʊ hi sez/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: “Không,” chú ấy nói.</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">7. “The sky in my city is often grey because there are too many cars.”</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/ðə skaɪ ɪn maɪ ˈsɪt.i ɪz ˈɔː.fən ɡreɪ bɪˈkʌz ðer ɑr tuː ˈmen.i kɑrz/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: “Bầu trời ở thành phố của chú thường xám vì có quá nhiều xe cộ.”</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">8. That’s why he is so excited!</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/ðæts waɪ hi ɪz soʊ ɪkˈsaɪ.tɪd/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: Đó là lý do chú ấy rất hào hứng!</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-blue-500 card">
+                    <p class="text-lg font-semibold text-gray-800">9. White clouds and a blue sky. It’s beautiful!</p>
+                    <p class="ipa-text text-sm mt-1 ipa-toggle">/waɪt klaʊdz ænd ə bluː skaɪ. ɪts ˈbjuː.tɪ.fəl/</p>
+                    <p class="translation-text text-sm mt-1 trans-toggle">Dịch: Mây trắng và bầu trời xanh. Thật đẹp!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Q&A Section -->
+        <section>
+            <h2 class="text-2xl font-bold text-blue-800 mb-6 flex items-center">
+                <span class="mr-2">❓</span> Câu hỏi ôn tập (Q&A)
+            </h2>
+            <div class="grid grid-cols-1 gap-6" id="qa-container">
+                <!-- Question 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q1</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">Who sends the picture?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/huː sendz ðə ˈpɪk.tʃər/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Ai là người gửi bức ảnh?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: My uncle sends the picture.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/maɪ ˈʌŋ.kəl sendz ðə ˈpɪk.tʃər/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Chú của tôi gửi bức ảnh.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q2</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">What is in the picture?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/wʌt ɪz ɪn ðə ˈpɪk.tʃər/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Có gì trong bức ảnh?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: It is a picture of a blue sky and white clouds.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/ɪt ɪz ə ˈpɪk.tʃər əv ə bluː skaɪ ænd waɪt klaʊdz/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Đó là một bức ảnh về bầu trời xanh và những đám mây trắng.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q3</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">How does the uncle feel when he sees the blue sky?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/haʊ dʌz ðə ˈʌŋ.kəl fiːl wen hiː siːz ðə bluː skaɪ/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Người chú cảm thấy thế nào khi nhìn thấy bầu trời xanh?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: He is so happy to see the blue sky.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/hiː ɪz soʊ ˈhæp.i tə siː ðə bluː skaɪ/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Chú ấy rất vui khi nhìn thấy bầu trời xanh.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q4</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">Does the character wonder why his uncle is happy?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/dʌz ðə ˈkær.ək.tər ˈwʌn.dər waɪ hɪz ˈʌŋ.kəl ɪz ˈhæp.i/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Nhân vật chính có tự hỏi tại sao chú mình lại vui không?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: Yes, the character wonders why.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/jes ðə ˈkær.ək.tər ˈwʌn.dər waɪ/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Có, nhân vật chính tự hỏi tại sao.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q5</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">What question does the character ask?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/wʌt ˈkwes.tʃən dʌz ðə ˈkær.ək.tər æsk/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Nhân vật chính đã hỏi câu hỏi gì?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: "Isn’t the sky always blue?"</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/ˈɪz.ənt ðə skaɪ ˈɔːl.weɪz bluː/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: "Bầu trời chẳng phải lúc nào cũng xanh sao?"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q6</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">Is the sky always blue everywhere?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/ɪz ðə skaɪ ˈɔːl.weɪz bluː ˈev.ri.wer/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Bầu trời có phải lúc nào cũng xanh ở mọi nơi không?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: No, it is not always blue.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/noʊ ɪt ɪz nɑːt ˈɔːl.weɪz bluː/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Không, không phải lúc nào nó cũng xanh.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q7</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">What color is the sky in the uncle's city?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/wʌt ˈkʌl.ər ɪz ðə skaɪ ɪn ðə ˈʌŋ.kəlz ˈsɪt.i/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Bầu trời ở thành phố của người chú có màu gì?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: The sky in his city is often grey.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/ðə skaɪ ɪn hɪz ˈsɪt.i ɪz ˈɔː.fən ɡreɪ/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Bầu trời ở thành phố của chú ấy thường có màu xám.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q8</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">Why is the sky in his city often grey?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/waɪ ɪz ðə skaɪ ɪn hɪz ˈsɪt.i ɪz ˈɔː.fən ɡreɪ/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Tại sao bầu trời ở thành phố của chú ấy lại thường có màu xám?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: Because there are too many cars.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/bɪˈkʌz ðer ɑr tuː ˈmen.i kɑrz/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Bởi vì có quá nhiều xe cộ.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q9</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">Why is the uncle so excited?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/waɪ ɪz ðə ˈʌŋ.kəl soʊ ɪkˈsaɪ.tɪd/</p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Tại sao người chú lại hào hứng như vậy?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: Because he can see a beautiful blue sky instead of a grey one.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/bɪˈkʌz hiː kæn siː ə ˈbjuː.tɪ.fəl bluː skaɪ ɪnˈsted əv ə ɡreɪ wʌn/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Bởi vì chú ấy được nhìn thấy bầu trời xanh tuyệt đẹp thay vì một bầu trời xám xịt.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
+                    <div class="p-6">
+                        <div class="flex items-start">
+                            <span class="bg-blue-100 text-blue-700 font-bold px-3 py-1 rounded-lg mr-3">Q10</span>
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900">How are the white clouds and blue sky described?</h3>
+                                <p class="ipa-text text-xs mt-1 ipa-toggle">/haʊ ɑːr ðə waɪt klaʊdz ænd bluː skaɪ dɪˈskraɪbd/ </p>
+                                <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Những đám mây trắng và bầu trời xanh được miêu tả như thế nào?</p>
+                            </div>
+                        </div>
+                        <button onclick="toggleAnswer(this)" class="mt-4 text-blue-600 font-semibold text-sm flex items-center hover:underline">
+                            Xem câu trả lời <span class="ml-1">↓</span>
+                        </button>
+                        <div class="hidden-content mt-4 pt-4 border-t border-dashed">
+                            <p class="text-green-700 font-semibold">Answer: They are beautiful.</p>
+                            <p class="ipa-text text-xs mt-1 ipa-toggle">/ðeɪ ɑːr ˈbjuː.tɪ.fəl/</p>
+                            <p class="translation-text text-xs mt-1 trans-toggle">Dịch: Chúng thật đẹp.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleVisibility(type) {
+            const className = type === 'ipa' ? 'ipa-toggle' : 'trans-toggle';
+            const elements = document.getElementsByClassName(className);
+            for (let el of elements) {
+                el.classList.toggle('hidden');
+            }
+        }
+
+        function toggleAnswer(btn) {
+            const parent = btn.parentElement;
+            parent.classList.toggle('show');
+            btn.innerHTML = parent.classList.contains('show') 
+                ? 'Ẩn câu trả lời <span class="ml-1">↑</span>' 
+                : 'Xem câu trả lời <span class="ml-1">↓</span>';
+        }
+    </script>
+</body>
+</html>
